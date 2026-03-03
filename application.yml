@@ -1,19 +1,13 @@
-server:
-  port: ${PORT}
-  address: 0.0.0.0
-
 lavalink:
   server:
     password: "youshallnotpass"
     sources:
       youtube: false
-      soundcloud: true
-      bandcamp: true
-      twitch: true
-      vimeo: true
-      http: true
-      local: false
 
   plugins:
-    - dependency: "dev.lavalink.youtube:youtube-plugin:1.11.5"
+    - dependency: "dev.lavalink.youtube:youtube-plugin:1.18.0"
       repository: "https://maven.lavalink.dev/releases"
+      snapshot: false
+      options:
+        allowSearch: true
+        allowDirectVideoIds: true
